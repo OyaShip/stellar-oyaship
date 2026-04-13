@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Rust / Soroban
+target/
+Cargo.lock
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
